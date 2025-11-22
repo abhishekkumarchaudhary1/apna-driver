@@ -32,9 +32,9 @@ export default function Header() {
           <Image
             src="/apnaDriverLogoSvgTranparent.svg"
             alt="Apna Driver"
-            width={180}
-            height={60}
-            className="h-18 w-auto"
+            width={2000}
+            height={2000}
+            className="h-12 w-auto"
             priority
           />
         </Link>
