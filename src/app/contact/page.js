@@ -21,7 +21,7 @@ export default function ContactPage() {
         <h1 className="text-4xl font-semibold text-[#1a1a1a]">Contact us</h1>
         <p className="max-w-3xl text-base leading-relaxed text-[#6b6b6b]">
           Reach out for bookings, partnership inquiries, or to onboard your
-          vehicle onto the Bus OG network. Our team responds within business
+          vehicle onto the Apna Driver network. Our team responds within business
           hours and monitors urgent requests after hours.
         </p>
       </motion.header>

@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata = {
-  title: "Bus OG - Corporate & Individual Vehicle Rentals",
+  title: "Apna Driver - Corporate & Individual Vehicle Rentals",
   description:
     "Book vetted drivers with cars, buses, and canters tailored for corporate travel, events, and cargo.",
 };

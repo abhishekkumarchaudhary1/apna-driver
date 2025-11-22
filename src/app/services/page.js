@@ -70,7 +70,7 @@ export default function ServicesPage() {
         </h2>
         <p className="text-base leading-relaxed text-[#6b6b6b]">
           Need to split passengers, add extra stops, or load stage equipment?
-          Your Bus OG coordinator will tailor manifests, confirm the right
+          Your Apna Driver coordinator will tailor manifests, confirm the right
           drivers, and share service updates on WhatsApp or email—whichever you
           prefer.
         </p>

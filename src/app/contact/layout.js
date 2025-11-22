@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Contact | Bus OG",
+  title: "Contact | Apna Driver",
   description:
-    "Get in touch with Bus OG for bookings, partnerships, or driver onboarding. Call, email, or send a quick query.",
+    "Get in touch with Apna Driver for bookings, partnerships, or driver onboarding. Call, email, or send a quick query.",
 };
 
 export default function ContactLayout({ children }) {

@@ -29,9 +29,9 @@ export default function AboutPage() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
       >
-        <h1 className="text-4xl font-semibold text-[#1a1a1a]">About Bus OG</h1>
+        <h1 className="text-4xl font-semibold text-[#1a1a1a]">About Apna Driver</h1>
         <p className="max-w-3xl text-base leading-relaxed text-[#6b6b6b]">
-          Bus OG was founded to make corporate and personal transport simple,
+          Apna Driver was founded to make corporate and personal transport simple,
           punctual, and accountable. Our coordinators combine deep route
           knowledge with a dependable driver network so you can move people and
           cargo without surprises.

@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Our Team | Bus OG",
+  title: "Our Team | Apna Driver",
   description:
-    "Meet the leadership team driving Bus OG forward with innovation and excellence.",
+    "Meet the leadership team driving Apna Driver forward with innovation and excellence.",
 };
 
 export default function TeamLayout({ children }) {

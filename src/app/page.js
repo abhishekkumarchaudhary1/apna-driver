@@ -100,7 +100,7 @@ export default function Home() {
             Coordinated moves for teams, guests, and cargo.
           </h2>
           <p className="text-base leading-relaxed text-[#6b6b6b]">
-            From sunrise site visits to late-night airport transfers, Bus OG
+            From sunrise site visits to late-night airport transfers, Apna Driver
             keeps the wheels turning. Our coordinators balance routes, verify
             drivers, and monitor each trip until the final drop-off.
           </p>
@@ -219,7 +219,7 @@ export default function Home() {
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <p>© {currentYear} Bus OG. Vehicles and drivers that keep you moving.</p>
+        <p>© {currentYear} Apna Driver. Vehicles and drivers that keep you moving.</p>
         <div className="flex gap-5">
           <Link href="/services" className="hover:text-[#1a1a1a]">
             Services

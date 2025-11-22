@@ -14,7 +14,7 @@ export default function TeamPage() {
       >
         <h1 className="text-4xl font-semibold text-[#1a1a1a]">Our team</h1>
         <p className="max-w-3xl text-base leading-relaxed text-[#6b6b6b]">
-          Meet the leadership team driving Bus OG forward with innovation and
+          Meet the leadership team driving Apna Driver forward with innovation and
           excellence.
         </p>
       </motion.header>
@@ -43,7 +43,7 @@ export default function TeamPage() {
           <p className="text-lg font-medium text-[#6b6b6b]">CEO</p>
           <p className="text-base leading-relaxed text-[#6b6b6b]">
             With a vision to transform corporate and personal transportation, Vivek
-            leads Bus OG with strategic insight and a commitment to excellence. His
+            leads Apna Driver with strategic insight and a commitment to excellence. His
             leadership drives innovation in fleet management and customer service,
             ensuring every journey is seamless and reliable.
           </p>
@@ -107,7 +107,7 @@ export default function TeamPage() {
           </h2>
           <p className="text-lg font-medium text-[#6b6b6b]">CTO</p>
           <p className="text-base leading-relaxed text-[#6b6b6b]">
-            Abhishek brings technical expertise and innovation to Bus OG,
+            Abhishek brings technical expertise and innovation to Apna Driver,
             overseeing the development of cutting-edge solutions for fleet
             management and customer experience. His passion for technology drives
             continuous improvement in our digital platforms and operational

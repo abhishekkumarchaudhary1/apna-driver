@@ -1,9 +1,9 @@
 import { Suspense } from "react";
 
 export const metadata = {
-  title: "Booking | Bus OG",
+  title: "Booking | Apna Driver",
   description:
-    "Submit your vehicle booking with Bus OG. Choose cars, buses, or canters and we will confirm a vetted driver.",
+    "Submit your vehicle booking with Apna Driver. Choose cars, buses, or canters and we will confirm a vetted driver.",
 };
 
 export default function BookingLayout({ children }) {
